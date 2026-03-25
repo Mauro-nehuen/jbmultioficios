@@ -1,0 +1,10 @@
+
+/* SECCION DEL HEROE */
+
+.plomeria_container {
+    background-image: linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)), url("../img/plomeria.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 9rem 3rem;
+}

@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Normalize css -->
+    <link rel="stylesheet" href="normalize.css">
+    <!-- hoja de estilos -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="testimonios.js">
+    <!-- icono de la pagina -->
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <!-- Descripcion de la pagina -->
+    <meta name="description" content="JB Multioficios brinda soluciones en construcción, reparaciones y mantenimiento en: herrería, plomería, albañilería y PVC en Zona Oeste y alrededores.">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <!-- Tipografias -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!------------------------ Font-Awesome Link ------------------------>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"/>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/brands.min.css"/>
+    
+        <!------------------------ Swiper File Link ------------------------>
+        <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+
+        <!------------------------ Boxicons Link ------------------------>
+        <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"> 
+    <title>JB Multioficios</title>
+</head>
+<body>
+<!-- SECCION DEL ENCABEZADO -->
+    <header id="header">
+        <nav id="nav">
+            <img class="nav_logo" src="img/logo.png">
+            <input type="checkbox" name="" id="menu">
+            <label for="menu" class="header_icon">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+            <ul class="nav_list">
+                <li><a href="index.html" target="_blank" class="nav_links">Inicio</a></li>
+                <li><a href="#Servicios" class="nav_links">Servicios</a></li>
+                <li><a href="subpaginas/sobrenosotros.html" class="nav_links" target="_blank">Nosotros</a></li>
+                <li><a href="#Contacto" class="nav_links">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<!-- CONTENIDO DE LA PAGINA -->
+    <main id="main">
+        <div class="main_container">
+            <!--  SECCION DEL HEROE -->
+            <section class="main_hero">
+                <header class="section_hero">
+                    <div class="hero_info">
+                        <h1>
+                            JB Multioficios
+                        </h1>
+                        <p>
+                            Soluciones para tu hogar y obra<br>
+                            Ofrecemos servicios de herrería, plomería, albañilería y trabajos en PVC para reparaciones, remodelaciones y nuevos proyectos.
+                        </p>
+                    </div>
+                </header>
+            </section>
+            <!-- SECCION DE SERVICIOS -->
+            <section class="main_invitacion" id="Servicios">
+                <div class="invitacion_container">
+                    <div class="servicios_top title_orange2">
+                        <h2>Nuestros Servicios</h2>
+                    </div>
+                    <div class="productos_info">
+                        <a href="Servicios/herreria.html" target="_blank">
+                            <div class="container_info one title_orange text">
+                                <h2>Herrería</h2>
+                                <p>
+                                    Trabajos en metal, rejas, estructuras y soluciones de herrería para el hogar y la obra.
+                                </p>
+                            </div>
+                        </a>
+                        <a href="Servicios/plomeria.html" target="_blank">
+                            <div class="container_info two title_orange text">
+                                <h2>Plomería</h2>
+                                <p>
+                                    Instalaciones, reparaciones y mantenimiento de sistemas de agua.
+                                </p>
+                            </div>
+                        </a>
+                        <a href="Servicios/albañileria.html" target="_blank">
+                            <div class="container_info three title_orange text">
+                                <h2>Albañilería</h2>
+                                <p>
+                                    Construcción, remodelaciones, reparaciones y trabajos generales de obra.
+                                </p>
+                            </div>
+                        </a>
+                        <a href="Servicios/pvc.html" target="_blank">
+                            <div class="container_info four title_orange text">
+                                <h2>PVC</h2>
+                                <p>
+                                    Instalación y reparación de cañerías y sistemas en PVC.
+                                </p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+        <!------------------------ Testimonials Section Begin ------------------------>
+        <section id="testimonials" class="testimonials">
+            <div class="section_name"><span>Lo que dicen nuestros clientes</span></div>
+            <div class="obj">
+                <div class="shp">
+                    <span class="object shape1" data-value="30"></span>
+                    <span class="object shape2" data-value="-20"></span>
+                    <span class="object shape3" data-value="40"></span>
+                    <span class="object shape4" data-value="-10"></span>
+                </div>
+            </div>
+            <div class="testi_wrapper">
+                <div class="swiper testimonial-slider">
+                    <div class="swiper-wrapper">
+                        <!--slide start-->
+                        <div class="swiper-slide testimonial-slide row">
+                            <div class="testi_content row">
+                                <i class="fas fa-quote-left"></i>
+                                <div class="text">Excelente trabajo, muy responsables y prolijos. Me hicieron un portón y quedó mejor de lo que esperaba. Los recomiendo totalmente.
+                                </div>
+                                <i class="fas fa-quote-right"></i>
+                                <div class="client_info">
+                                    <div class="client_pic">
+                                        <a href="#">
+                                            <img src="img/carlos.png" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="client_details">
+                                        <div class="sub_heading">
+                                            Carlos Gómez
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--slide end-->
+                        <!--slide start-->
+                        <div class="swiper-slide testimonial-slide row">
+                            <div class="testi_content row">
+                                <i class="fas fa-quote-left"></i>
+                                <div class="text">Quedé muy conforme con el servicio. Vinieron a arreglar un problema de plomería y lo solucionaron rápido y sin complicaciones. Muy atentos.
+                                </div>
+                                <i class="fas fa-quote-right"></i>
+                                <div class="client_info">
+                                    <div class="client_pic">
+                                        <a href="#">
+                                            <img src="img/maria.png" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="client_details">
+                                        <div class="sub_heading">
+                                            María Fernández
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--slide end-->
+                        <!--slide start-->
+                        <div class="swiper-slide testimonial-slide row">
+                            <div class="testi_content row">
+                                <i class="fas fa-quote-left"></i>
+                                <div class="text">Muy buen trabajo en albañilería, cumplieron con los tiempos y dejaron todo en condiciones. Se nota que saben lo que hacen.
+                                </div>
+                                <i class="fas fa-quote-right"></i>
+                                <div class="client_info">
+                                    <div class="client_pic">
+                                        <a href="#">
+                                            <img src="img/juan.png" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="client_details">
+                                        <div class="sub_heading">
+                                            Juan Pérez
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--slide end-->
+                        <!--slide start-->
+                        <div class="swiper-slide testimonial-slide row">
+                            <div class="testi_content row">
+                                <i class="fas fa-quote-left"></i>
+                                <div class="text">Les pedí un trabajo de PVC para el techo y quedó impecable. Muy prolijo y rápido. Sin dudas los volvería a llamar.
+                                </div>
+                                <i class="fas fa-quote-right"></i>
+                                <div class="client_info">
+                                    <div class="client_pic">
+                                        <a href="#">
+                                            <img src="img/laura.png" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="client_details">
+                                        <div class="sub_heading">
+                                            Laura Martínez
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--slide end-->
+                        <!--slide start-->
+                        <div class="swiper-slide testimonial-slide row">
+                            <div class="testi_content row">
+                                <i class="fas fa-quote-left"></i>
+                                <div class="text">Excelente atención y compromiso. Me asesoraron bien desde el principio y el resultado final fue justo lo que necesitaba.
+                                </div>
+                                <i class="fas fa-quote-right"></i>
+                                <div class="client_info">
+                                    <div class="client_pic">
+                                        <a href="#">
+                                            <img src="img/diego.png" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="client_details">
+                                        <div class="sub_heading">
+                                            Diego Rodríguez
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--slide end-->
+                        <!--slide start-->
+                        <div class="swiper-slide testimonial-slide row">
+                            <div class="testi_content row">
+                                <i class="fas fa-quote-left"></i>
+                                <div class="text">Los contacté por un problema con el tanque de agua y lo resolvieron haciendo un maravilloso trabajo. Laburan muy bien y explican todo claro, eso se agradece.
+                                </div>
+                                <i class="fas fa-quote-right"></i>
+                                <div class="client_info">
+                                    <div class="client_pic">
+                                        <a href="">
+                                            <img src="img/matias.png" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="client_details">
+                                        <div class="sub_heading">
+                                            Matías López
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--slide end-->
+                        <!--slide start-->
+                        <div class="swiper-slide testimonial-slide row">
+                            <div class="testi_content row">
+                                <i class="fas fa-quote-left"></i>
+                                <div class="text">Me hicieron un trabajo de rejas en casa y quedaron muy bien terminadas. Fueron puntuales y ordenados
+                                </div>
+                                <i class="fas fa-quote-right"></i>
+                                <div class="client_info">
+                                    <div class="client_pic">
+                                        <a href="">
+                                            <img src="img/daniela.png" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="client_details">
+                                        <div class="sub_heading">
+                                            Daniela Ruiz
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--slide end-->
+                        <!--slide start-->
+                        <div class="swiper-slide testimonial-slide row">
+                            <div class="testi_content row">
+                                <i class="fas fa-quote-left"></i>
+                                <div class="text">Necesitaba colocar cerámicas en una parte de la casa y el resultado fue muy bueno. Cumplieron con lo que habíamos hablado desde el principio.
+                                </div>
+                                <i class="fas fa-quote-right"></i>
+                                <div class="client_info">
+                                    <div class="client_pic">
+                                        <a href="">
+                                            <img src="img/Sergio.png" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="client_details">
+                                        <div class="sub_heading">
+                                            Sergio Acosta
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--slide end-->
+                    </div>
+                    <div class="testimonial-slider-control row">
+                        <div class="swiper-button-prev slider-arrow">
+                            <i class="fas fa-arrow-left"></i>
+                        </div>
+                        <div class="swiper-button-next slider-arrow">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+            <!-- SECCION DE CONTACTO -->
+            <section class="main_contacto" id="Contacto">
+                <div class="contacto_container title_orange text">
+                            <h2>¿Quieres contactarnos?</h2>
+                            <p>
+                                Si necesitas realizar una reparación, remodelación o proyecto nuevo, contáctanos y te ayudaremos a encontrar la mejor solución.
+                            </p>
+                            <a href="http://wa.me/22524353">WhatsApp</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+<!-- SECCION DEL PIE DE PAGINA -->
+        <footer class="main_footer">
+            <div class="section_footer">
+                <div class="footer_content">
+                    <h3>Sobre nosotros</h3>
+                    <li>
+                        <a href="subpaginas/sobrenosotros.html" target="_blank">Informacion</a>
+                    </li>
+                    <li>
+                        <a href="#Servicios">Servicios</a>
+                    </li>
+                    <li>
+                        <a href="#Contacto">Contacto</a>
+                    </li>
+                </div>
+                <div class="footer_content">
+                    <h3>Politicas de la pagina</h3>
+                    <li>
+                        <a href="#" target="_blank">Cookies</a>
+                    </li>
+                    <li>
+                        <a href="#" target="_blank">Privacidad</a>
+                    </li>
+                    <li>
+                        <a href="#" target="_blank">Terminos y condiciones</a>
+                    </li>
+                </div>
+                <div class="footer_content footer_content_redes">
+                    <h3>Siguenos</h3>
+                    <div class="footer_redes">
+                        <a href="https://www.instagram.com/jbmultioficios?igsh=MXh6azB1OWZxYzdveA==" target="_blank">
+                            <li>
+                                <i class="fa-brands fa-instagram"></i>
+                            </li>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="section_footer_name">
+                <h3>
+                    JB Multioficios
+                </h3>
+            </div>
+        </footer>
+    <!------------------------ Swiper.js Link ------------------------>
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+
+    <!------------------------ MainScript File ------------------------>
+    <script src="mainscript.js"></script>
+</body>
+</html>
